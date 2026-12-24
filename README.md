@@ -44,7 +44,9 @@ Desenvolvo sistemas que resolvem problemas reais, do chão de fábrica ao pequen
 * Cardápio online em que o cliente monta o pedido e o envia pelo WhatsApp, sem servidor e sem comissão de aplicativo. App da loja (PWA) que imprime comandas numa impressora térmica via Bluetooth ou USB, com QR Code Pix.
 * Em uso por uma açaiteria de Juiz de Fora.
 * **Stack:** JavaScript, HTML/CSS, PWA, Web Bluetooth, ESC/POS, Firebase, GitHub Pages. Testes unitários e ponta a ponta.
-* **[Ver o cardápio](https://juan-desenvolvedor.github.io/sonhogelado/)**
+* **[Ver o cardápio](https://juan-desenvolvedor.github.io/sonhogelado/)** · **[Vídeo da demonstração](https://github.com/Juan-Desenvolvedor/sonhogelado/blob/main/docs/demo/demonstracao.mp4)**
+
+<img src="https://raw.githubusercontent.com/Juan-Desenvolvedor/sonhogelado/main/docs/demo/demonstracao.gif" alt="Demonstração do cardápio digital" width="260">
 
 **Sistema de Monitoramento de Produção Hora a Hora (IIoT)** · em validação
 * Contagem automática e acompanhamento de produção em tempo real: sensor óptico, IHM touch para lotes e paradas e quadro digital com atingimento de meta por hora e turno.
@@ -56,7 +58,7 @@ Desenvolvo sistemas que resolvem problemas reais, do chão de fábrica ao pequen
 
 * **Seguidor Solar (Delta Solar Tracker), 2023:** rastreador solar para painéis fotovoltaicos. C/C++, Arduino, ESP32 e impressão 3D.
 * **Medidor de Poluição do Ar (Iniciação Científica, ICEB), 2023–2024:** dispositivo para medir a qualidade do ar. C/C++, Arduino e sensores.
-* **[Quiz Interativo](https://github.com/Juan-Desenvolvedor/01-Quiz):** aplicação web de perguntas sobre desenvolvimento web. HTML, CSS e JavaScript. **[Jogar](https://juan-desenvolvedor.github.io/01-Quiz/Inicio.html)**
+* **[Quiz Interativo](https://github.com/Juan-Desenvolvedor/01-Quiz):** aplicação web de perguntas sobre desenvolvimento web. HTML, CSS e JavaScript. **[Jogar](https://juan-desenvolvedor.github.io/01-Quiz/Inicio.html)** · **[Vídeo](https://github.com/Juan-Desenvolvedor/01-Quiz/blob/main/docs/demo/demonstracao.mp4)**
 
 ---
 
